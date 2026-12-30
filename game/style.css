@@ -1,10 +1,15 @@
-/* Aurora Sheet Curling — page shell. The game itself is one canvas. */
+/* Aurora Sheet Championship — page shell. The game itself is one
+   canvas; the page is a dark arena backdrop that makes the floodlit
+   sheet glow. No external fonts or images. */
 * { box-sizing: border-box; }
 html, body {
   margin: 0;
   min-height: 100%;
-  background: radial-gradient(1200px 700px at 50% -10%, #12325e 0%, #050b1d 55%, #02040c 100%);
-  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  background:
+    radial-gradient(1100px 520px at 22% -8%, rgba(52, 255, 190, 0.14) 0%, rgba(52, 255, 190, 0) 60%),
+    radial-gradient(900px 560px at 82% -12%, rgba(56, 189, 248, 0.16) 0%, rgba(56, 189, 248, 0) 60%),
+    radial-gradient(1200px 700px at 50% -10%, #12325e 0%, #050b1d 55%, #02040c 100%);
+  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 #stage {
   min-height: 100vh;
@@ -17,8 +22,12 @@ html, body {
   height: auto;
   aspect-ratio: 1280 / 800;
   border-radius: 18px;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(125, 211, 252, 0.25),
-    0 0 90px rgba(52, 255, 190, 0.10);
+  background: #050b1d;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(125, 211, 252, 0.28),
+    0 0 110px rgba(52, 255, 190, 0.12),
+    0 0 60px rgba(245, 158, 11, 0.07);
   cursor: crosshair;
   user-select: none;
   -webkit-user-select: none;
